@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./css/style.css">
+
+    <title>Portfólio</title>
+</head>
+<!-- Forçar visibilidade do body -->
+<body class="page-portfolio" style="display:block; visibility:visible;">
+    <header id="header-fixo" class="cabecalho-fixo">
+        <!-- Indica que este é o título principal -->
+        <span class="logo-texto" aria-label="Portfólio de Stephane">Stephane B. Souza - Portfólio</span>
+        
+        <!-- Menu de navegação -->
+        <nav class="menu-navegacao" id="desktop-nav" aria-label="Navegação Principal do Portfólio">
+            <a href="sobre.html" data-page="sobre" class="menu-link">Sobre Mim</a>
+            <a href="formacao.html" data-page="formacao" class="menu-link">Formação</a>
+            <a href="portfolio.html" data-page="portfolio" class="menu-link">Portfólio</a>
+            <a href="contato.html" data-page="contato" class="menu-link">Contato</a>
+        </nav>
+
+        <div class="controle-tema">
+            <ul class="menu-tema">
+                <!-- O item pai 'Tema' não tem função, apenas exibe o submenu no hover -->
+                <li>
+                    <!-- Rótulo para indicar a função do dropdown -->
+                    <a href="#" class="menu-link" style="border-bottom: none;" aria-label="Alternar Tema (Claro ou Escuro)">Tema</a>
+                    <ul class="submenu">
+                        <!-- Links de tema no submenu. O JS usará os IDs. -->
+                        <li><a href="#" id="light-theme-btn" data-theme="claro" class="submenu-item">Claro</a></li>
+                        <li><a href="#" id="dark-theme-btn" data-theme="escuro" class="submenu-item">Escuro</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="container-principal">
+        <!-- Tornar a seção visível -->
+        <section id="portfolio" class="secao-pagina active">
+            <div class="card-conteudo">
+                <h2 class="titulo-secao">Portfólio - Projetos</h2>
+
+                <div class="grid-portfolio">
+                    <!-- Item 1 -->
+                    <div class="item-portfolio">
+                        <h4 style="color: var(--cor-destaque-roxo); font-weight: bold;">Exemplo 1 Lorem, ipsum.</h4>
+                        <p class="text-sm" style="color: var(--cor-texto-secundario); margin-top: 8px;">Descrição do projeto.
+                        <div class="mt-3">
+                            <span class="tag-tecnologia">Tags</span>
+                            <span class="tag-tecnologia">Tags</span>
+                        </div>
+                        <br>
+                        <!-- Indica o destino do link -->
+                        <a href="#" class="menu-link mt-3 block" style="border-bottom: none;" aria-label="Ver detalhes do projeto Exemplo 1 Lorem, ipsum">Ver Projeto &rarr;</a>
+                    </div>
+<br><br>
+                    <!-- Item 2 -->
+                    <div class="item-portfolio">
+                        <h4 style="color: var(--cor-destaque-roxo); font-weight: bold;">Exemplo 2 Lorem, ipsum.</h4>
+                        <p class="text-sm" style="color: var(--cor-texto-secundario); margin-top: 8px;">Descrição do projeto.</p>
+                        <div class="mt-3">
+                            <span class="tag-tecnologia">Tags</span>
+                            <span class="tag-tecnologia">Tags</span>
+                        </div>
+                        <br>
+                        <!-- Indica o destino do link -->
+                        <a href="#" class="menu-link mt-3 block" style="border-bottom: none;" aria-label="Ver detalhes do projeto Exemplo 2 Lorem, ipsum.">Ver Projeto &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="js/geral.js"></script>
+</body>
+</html>

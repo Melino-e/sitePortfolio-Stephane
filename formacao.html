@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Formação</title>
+</head>
+<body>
+    <header id="header-fixo" class="cabecalho-fixo">
+        <span class="logo-texto" aria-label="Portfólio de Stephane">Stephane - Portfólio</span>
+
+                <nav class="menu-navegacao" id="desktop-nav" aria-label="Navegação Principal do Portfólio">
+            <a href="sobre.html" data-page="sobre" class="menu-link">Sobre Mim</a>
+            <a href="formacao.html" data-page="formacao" class="menu-link">Formação</a>
+            <a href="portfolio.html" data-page="portfolio" class="menu-link">Portfólio</a>
+            <a href="contato.html" data-page="contato" class="menu-link">Contato</a>
+        </nav>
+        
+                <div class="controle-tema">
+             <ul class="menu-tema">
+                <li>
+                                        <a href="#" class="menu-tema-pai" style="border-bottom: none;" aria-label="Alternar Tema (Claro ou Escuro)">Tema</a>
+                    <ul class="submenu">
+                        <li><a href="#" id="light-theme-btn" data-theme="claro" class="submenu-item">Claro</a></li>
+                        <li><a href="#" id="dark-theme-btn" data-theme="escuro" class="submenu-item">Escuro</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="container-principal">
+                <section id="formacao" class="secao-pagina">
+            <div class="card-conteudo">
+                <h2 class="titulo-secao">Formação e Qualificações</h2>
+
+                <table class="tabela-acessivel" summary="Tabela que resume a formação acadêmica e a experiência profissional recente do portfólio.">
+                    <caption>Histórico de Formação e Experiência</caption>
+
+                     <thead>
+                        <tr>
+                            <th scope="col">Tipo</th>
+                            <th scope="col">Título/Cargo</th>
+                            <th scope="col">Instituição/Empresa</th>
+                            <th scope="col">Período</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <th scope="row">Formação</th>
+                            <td>Bacharelado em Engenharia de Software</td>
+                            <td>Centro Universitário Internacional (Uninter)</td>
+                            <td>2024 - Atual</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Curso</th>
+                            <td>Analista de Dados IBM</td>
+                            <td>IBM</td>
+                            <td>2024</td>
+                        </tr>
+
+                    </tbody>
+                    
+                    <tfoot>
+                        <tr>
+                            <td colspan="4" style="text-align: center; font-style: italic; color: var(--cor-texto-secundario);">Para mais detalhes, acesse a seção Sobre Mim.</td>
+                        </tr>
+                    </tfoot>
+            </table>
+
+                <h3 class="mt-8 mb-4" style="color: var(--cor-texto-claro); font-weight: bold; border-bottom: 1px solid #555;">Idiomas</h3>
+                <ul style="list-style-type: disc; margin-left: 20px; color: var(--cor-texto-claro);">
+                    <li>Português (Nativo)</li>
+                    <li>Inglês (Intermediário)</li>
+                     <li>Japonês (Básico)</li>
+                     <li>Espanhol (Intermediário)</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <script src="js/geral.js"></script>
+</body>
+</html>

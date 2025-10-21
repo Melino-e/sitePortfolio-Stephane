@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./css/style.css">
+    
+    <title>Contato</title>
+</head>
+<body>
+    <header id="header-fixo" class="cabecalho-fixo">
+        <span class="logo-texto" aria-label="Portfólio de Stephane">Stephane B. Souza - Portfólio</span>
+        
+        <nav class="menu-navegacao" id="desktop-nav" aria-label="Navegação Principal do Portfólio">
+            <a href="sobre.html" data-page="sobre" class="menu-link">Sobre Mim</a>
+            <a href="formacao.html" data-page="formacao" class="menu-link">Formação</a>
+            <a href="portfolio.html" data-page="portfolio" class="menu-link">Portfólio</a>
+            <a href="contato.html" data-page="contato" class="menu-link">Contato</a>
+        </nav>
+        
+        <div class="controle-tema">
+            <ul class="menu-tema">
+                <li>
+                    <a href="#" class="menu-tema-pai" style="border-bottom: none;" aria-label="Alternar Tema (Claro ou Escuro)">Tema</a>
+                    <ul class="submenu">
+                        <li><a href="#" id="light-theme-btn" data-theme="claro" class="submenu-item">Claro</a></li>
+                        <li><a href="#" id="dark-theme-btn" data-theme="escuro" class="submenu-item">Escuro</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </header>
+    
+    <main class="container-principal">
+        <section id="contato" class="secao-pagina">
+            <div class="card-conteudo formulario-contato">
+                <h2 class="titulo-secao text-center">Entre em Contato</h2>
+                
+                <form id="contact-form" class="mt-6" autocomplete="on">
+                    <div>
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" name="nome" class="campo-form" autocomplete="name" required>
+                    </div>
+                    
+                    <div>
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" class="campo-form" autocomplete="email" required>
+                    </div>
+
+                    <div>
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" class="campo-form" autocomplete="off" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit" aria-label="Enviar Mensagem de Contato">
+                        Enviar Mensagem
+                    </button>
+                    <div id="form-mensagem" class="msg-form hidden"></div>
+                </form>
+                
+                <div id="modal-sucesso" class="modal-container" role="dialog" aria-modal="true" aria-label="Confirmação de Envio">
+                    <div class="modal-conteudo"> 
+                        <h3 style="color:var(--cor-texto-terciario); font-size: 1.8rem; font-weight: bold; margin-bottom: 15px;">Mensagem enviada!</h3>
+                        <p style="color:var(--cor-texto-terciario); margin-bottom: 20px;">Obrigado por entrar em contato.</p>
+                        <button id="fechar-modal" style="background-color:#e5bbf5; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">Fechar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <script src="js/geral.js"></script>
+    <script src="./js/contato.js"></script> 
+</body>
+</html>

@@ -1,0 +1,438 @@
+/* Variáveis de cores e configurações */
+:root {
+    --cor-fundo-principal: #1c1c1c; 
+    --cor-destaque-roxo: #9933cc; 
+    --cor-card: #3a3a3a;
+    --cor-texto-claro: #8b5ec0; 
+    --cor-texto-terciario: #772b9c; 
+    --cor-borda-assimetrica: 25px 5px 25px 5px;
+    --header-height: 64px; 
+}
+
+/* Estilo Padrão tema escuro */
+body {
+    font-family: 'Times New Roman', serif;
+    background-color: var(--cor-fundo-principal);
+    color: var(--cor-texto-claro);
+    transition: background-color 0.3s, color 0.3s;
+    min-height: 100vh;
+    box-sizing: border-box;
+    display: block; 
+}
+
+a {
+    color: var(--cor-texto-terciario); 
+    text-decoration: underline; 
+}
+a:hover {
+    color: var(--cor-destaque-roxo);
+}
+
+/* Espaçamentos*/
+.mt-4 {
+    margin-top: 1.5rem; 
+}
+
+
+/* --- HEADER E NAVEGAÇÃO --- */
+.cabecalho-fixo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    min-height: var(--header-height);
+    z-index: 1000; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 10px 20px;
+    
+    background: url("../images/img-header.JPG") center/cover;
+    border-bottom: 3px solid var(--cor-destaque-roxo);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+
+.menu-navegacao {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    
+    margin: 0 auto; 
+    
+    flex-wrap: wrap;
+    z-index: 1001; 
+}
+
+.controle-tema {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.cabecalho-fixo .logo-texto,
+.cabecalho-fixo .menu-link {
+    color: var(--cor-texto-claro);
+    text-shadow: 0 1px 2px rgba(0,0,0,0.6);
+    font-size: 1.5rem;
+}
+
+.menu-link {
+    color: var(--cor-texto-claro);
+    padding: 10px 15px;
+    text-decoration: none; 
+    transition: color 0.2s, background-color 0.2s;
+}
+
+.menu-link:hover { 
+    color: #ffe0f0; 
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+}
+.menu-link.ativo {
+    font-weight: bold;
+    border-bottom: 2px solid var(--cor-texto-claro);
+}
+
+/* --- ESTILOS DO MENU DROPDOWN DE TEMA --- */
+.menu-tema {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    position: relative;
+    border-radius: var(--cor-borda-assimetrica); 
+}
+.submenu {
+    list-style: none;
+    padding: 5px 0;
+    margin: 0;
+    background-color: var(--cor-card);
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 120px;
+    display: none; 
+    border-radius: 5px 20px 5px 20px; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+    border: 1px solid #555;
+    z-index: 1001;
+}
+.menu-tema > li:hover > .submenu {
+    display: block; 
+}
+.submenu-item {
+    padding: 8px 15px;
+    display: block;
+    white-space: nowrap;
+    color: var(--cor-texto-claro);
+    text-decoration: none;
+    transition: background-color 0.2s;
+    text-align: center; 
+}
+.submenu-item:hover {
+    background-color: rgba(153, 51, 204, 0.2);
+    color: var(--cor-destaque-roxo);
+}
+
+
+/* --- CONTEÚDO PRINCIPAL E SEÇÕES --- */
+.container-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    display: block; 
+}
+
+.secao-pagina {
+    display: block; 
+    visibility: visible;
+    opacity: 1;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.titulo-secao {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--cor-destaque-roxo);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(153, 51, 204, 0.3);
+}
+
+.card-conteudo {
+    background-color: var(--cor-card);
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    border-radius: var(--cor-borda-assimetrica); 
+    border-top: 5px solid var(--cor-destaque-roxo);
+}
+
+
+.link-projeto {
+    font-size: inherit; 
+    color: var(--cor-destaque-roxo); 
+    text-decoration: underline; 
+    border-bottom: none;
+    transition: color 0.2s;
+}
+.link-projeto:hover {
+    color: #ffe0f0;
+}
+
+/* --- ESTILOS DO FORMULÁRIO --- */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--cor-texto-claro); 
+}
+
+.campo-form {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #555;
+    background-color: #2c2c2c;
+    color: var(--cor-texto-claro);
+    border-radius: 5px;
+    box-sizing: border-box; 
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.campo-form:focus {
+    border-color: var(--cor-destaque-roxo);
+    box-shadow: 0 0 5px rgba(153, 51, 204, 0.5);
+    outline: none;
+}
+
+textarea.campo-form {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.btn-submit {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: var(--cor-destaque-roxo);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.btn-submit:hover {
+    background-color: #772b9c; 
+    transform: translateY(-1px);
+}
+
+/* Mensagens de Formulário */
+#form-mensagem {
+    padding: 10px 15px;
+    margin-top: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    display: none; 
+}
+.erro {
+    background-color: #ffcccc; 
+    color: #cc0000;
+}
+
+
+/* --- ESTILOS DA MODAL --- */
+#modal-sucesso {
+    display: none; 
+    position: fixed;
+    z-index: 2000; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.7); 
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-conteudo {
+    background-color: var(--cor-card);
+    padding: 30px;
+    border: 1px solid var(--cor-destaque-roxo);
+    width: 80%;
+    max-width: 400px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.8);
+}
+
+.fechar-modal {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.fechar-modal:hover,
+.fechar-modal:focus {
+    color: var(--cor-destaque-roxo);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* --- ESTRUTURAS DE SEÇÃO --- */
+.secao-sobre {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    font-size: larger;
+}
+.foto-perfil {
+    flex-shrink: 0;
+    width: 200px;
+    height: 200px;
+    background-color: var(--cor-destaque-roxo);
+    border: 5px solid var(--cor-texto-claro);
+    border-radius: var(--cor-borda-assimetrica); 
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    color: white;
+    text-align: center;
+}
+.info-sobre {
+    flex-grow: 1;
+}
+
+/* --- ESTRUTURA DA TABELA --- */
+.tabela-acessivel {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff; 
+    border-radius: 10px;
+    overflow: hidden;
+}
+.tabela-acessivel caption {
+    caption-side: top;
+    text-align: left;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--cor-destaque-roxo);
+    padding-bottom: 10px;
+}
+.tabela-acessivel th, .tabela-acessivel td {
+    padding: 12px 15px;
+    text-align: left;
+    border: 1px solid #555;
+}
+.tabela-acessivel thead th {
+    background-color: var(--cor-destaque-roxo);
+    color: rgb(10, 10, 10);
+    font-weight: bold;
+    border-color: var(--cor-destaque-roxo);
+}
+
+.tabela-acessivel tbody th {
+    background-color: #ffffff;
+    color: #222; 
+    font-weight: normal;
+}
+.tabela-acessivel tfoot td {
+    background-color: #ffffff;
+    font-size: 0.9rem;
+    color: #555; 
+}
+
+
+/* --- TEMA CLARO --- */
+body.tema-claro {
+    background-color: #f0f0f0;
+    color: #333;
+}
+body.tema-claro .cabecalho-fixo {
+    background: url("../images/img-header-light.jpg");
+    background-size: cover;
+    background-position: center;
+}
+body.tema-claro .logo-texto,
+body.tema-claro .menu-link,
+body.tema-claro .submenu-item {
+    color: #2c2c2c;
+    text-shadow: none;
+}
+body.tema-claro .menu-link.ativo {
+    border-bottom: 2px solid #2c2c2c;
+}
+body.tema-claro .submenu-item:hover {
+    color: var(--cor-destaque-roxo);
+    background-color: #f0f0f0;
+}
+body.tema-claro .submenu {
+    background-color: white;
+    border: 1px solid #ccc;
+}
+body.tema-claro .card-conteudo {
+    background-color: white;
+    color: #2c2c2c;
+    box-shadow: 0 5px 15px #ffffff1a;
+    border-top: 5px solid var(--cor-destaque-roxo);
+}
+body.tema-claro .titulo-secao {
+    color: var(--cor-destaque-roxo);
+}
+/* Estilos Tema Claro para Contato */
+body.tema-claro .campo-form {
+    background-color: #fff;
+    color: #333;
+    border-color: #ccc;
+}
+body.tema-claro #form-mensagem.erro {
+    background-color: #ffefef; 
+    color: #cc0000;
+}
+body.tema-claro .modal-conteudo {
+    background-color: #fff;
+    color: #333;
+}
+body.tema-claro .tabela-acessivel {
+    background-color: #fff;
+    color: #222;
+}
+
+/* --- RESPONSIVIDADE --- */
+@media (max-width: 768px) {
+    .cabecalho-fixo {
+        padding: 8px 15px;
+    }
+    
+    .menu-navegacao {
+        width: 100%;
+        justify-content: center;
+        margin-top: 10px;
+    }
+    
+    .secao-sobre {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .foto-perfil { 
+        width: 150px;
+        height: 150px;
+        margin-bottom: 20px;
+    }
+    
+    .cabecalho-fixo {
+        justify-content: space-around;
+    }
+}
